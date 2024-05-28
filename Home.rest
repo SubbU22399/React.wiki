@@ -1,0 +1,25 @@
+
+#FOR CHANGING THE COLOUR OF BUTTON WHEN WE PERFORM LOGIN AND LOGOUT
+(WHEN YOU LOGIN THE BUTTON WILL HAVE ONE COLOR AND WHEN WHEN YOU LOGOUT IT WILL HAVE DIFFENRENT COLOR)
+
+ const [attribute, setAttribute] = useState("null");
+       <button
+            className={attribute}
+
+            onClick={() => {
+
+              btnName == "login" ? setBtnName("Logout") : setBtnName("login");
+
+              btnName == "login" ? setAttribute("bg-red-600  rounded-lg font-bold") : setAttribute("bg-green-600 rounded-lg font-bold");
+
+            }}>
+
+            {btnName}
+
+        </button>
+
+1.Created an useState variable for storing the Dynamic Attributes.
+
+2.Then with the help of ternary operator using the button name as a reference have stored two attribute type those will be selected according when the button name.
+
+3.when ever the button name changes then automatically the attributes will also gets changed according the button name.
